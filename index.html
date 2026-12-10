@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELORA | Luxury Cafe & Restaurant (Concept Demo)</title>
+<meta name="description" content="VELORA is a fictional luxury cafe concept created as a web design portfolio demonstration.">
+<link rel="icon" href="assets/logo/velora-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-bar">Concept demonstration. VELORA is a fictional cafe. Orders, bookings and reviews on this site are not real.</div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="VELORA home"><img src="assets/logo/velora-logo.svg" alt="" width="34" height="34"><span>Velora</span></a>
+  <nav id="menuLinks" aria-label="Main">
+    <a href="#about">About</a><a href="#featured">Signature</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reserve">Reserve</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="cart-btn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <h1>Slow coffee,<br>served beautifully.</h1>
+    <p>Single-origin espresso, hand-laid pastries and long, unhurried mornings. A fictional cafe, designed to show what your own could look like online.</p>
+    <div class="btn-row">
+      <a href="#menu" class="btn gold">Explore menu</a>
+      <button class="btn ghost" data-open-cart>Order now</button>
+    </div>
+    <ul class="hero-facts"><li>Open daily 8:00 to 22:00</li><li>Pickup and delivery</li><li>Table reservations</li></ul>
+  </div>
+  <div class="arch"><img src="assets/images/hero.svg" alt="Illustration of a latte with rising steam" fetchpriority="high"></div>
+</section>
+
+<section class="section about" id="about">
+  <div class="arch small"><img src="assets/images/about.svg" alt="Illustration of a breakfast plate and coffee" loading="lazy"></div>
+  <div class="about-copy">
+    <h2>A quiet room for good coffee</h2>
+    <span class="rule"></span>
+    <p>VELORA was imagined as a place where the espresso is dialed in every morning, the pastry is baked before sunrise and nobody hurries you out of your seat.</p>
+    <p>We roast in small batches, source from farms we can name and cook a short menu well. This page is a concept: the cafe, its story and its staff are fictional, built to demonstrate the design.</p>
+    <div class="stats"><div><b>12</b><span>single-origin beans</span></div><div><b>40+</b><span>menu items</span></div><div><b>6am</b><span>daily bake</span></div></div>
+  </div>
+</section>
+
+<section class="section dark" id="featured">
+  <div class="head"><h2>Signature drinks</h2><span class="rule"></span><p>Three pours our regulars would order first.</p></div>
+  <div class="grid3" id="featuredGrid"></div>
+  <div class="offers">
+    <div><h3>Morning pairing</h3><p>Any hot coffee with a pastry for $9, before 11:00. <em>Demo offer</em></p></div>
+    <div><h3>Weekend brunch</h3><p>Brunch for two with a pot of tea for $38, Saturday and Sunday. <em>Demo offer</em></p></div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="head"><h2>The menu</h2><span class="rule"></span><p>Prices are demo values in USD.</p></div>
+  <div class="filters" id="filters" role="tablist" aria-label="Menu categories"></div>
+  <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+</section>
+
+<section class="section dark" id="gallery">
+  <div class="head"><h2>From our kitchen</h2><span class="rule"></span><p>Illustrated placeholders. Replace with your own photography.</p></div>
+  <div class="gallery" id="galleryGrid"></div>
+</section>
+
+<section class="section reserve" id="reserve">
+  <div class="head"><h2>Reserve a table</h2><span class="rule"></span></div>
+  <div class="reserve-wrap">
+    <form id="reserveForm" novalidate>
+      <div class="row2">
+        <label>Full name<input name="name" type="text" autocomplete="name" placeholder="Your name"><small class="err"></small></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+880 1XXX XXXXXX"><small class="err"></small></label>
+      </div>
+      <div class="row3">
+        <label>Date<input name="date" type="date"><small class="err"></small></label>
+        <label>Time<select name="time"><option value="">Select</option></select><small class="err"></small></label>
+        <label>Guests<select name="guests"></select><small class="err"></small></label>
+      </div>
+      <label>Special requests<textarea name="notes" rows="3" placeholder="Birthday, window seat, allergies"></textarea></label>
+      <button class="btn gold" type="submit">Send request on WhatsApp</button>
+      <p class="note">A reservation is only confirmed once the cafe replies to your message. In this demo, the message goes to a placeholder number and no booking is made.</p>
+    </form>
+    <aside class="hours">
+      <h3>Opening hours</h3>
+      <dl><dt>Monday to Thursday</dt><dd>8:00 to 22:00</dd><dt>Friday and Saturday</dt><dd>8:00 to 23:30</dd><dt>Sunday</dt><dd>9:00 to 21:00</dd></dl>
+      <p>Groups of 8 or more: please message us in advance.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section dark" id="reviews">
+  <div class="head"><h2>What guests say</h2><span class="rule"></span><p><strong>Fictional demo reviews.</strong> Written for this concept, not from real customers.</p></div>
+  <div class="grid3">
+    <blockquote><p>The flat white was silky and the croissant still warm at nine. I stayed for two hours.</p><cite>Amina R., demo review</cite></blockquote>
+    <blockquote><p>Beautiful room, calm service. The pistachio tart is worth planning the day around.</p><cite>Daniel K., demo review</cite></blockquote>
+    <blockquote><p>Ordering for pickup took a minute and everything was ready when I walked in.</p><cite>Priya S., demo review</cite></blockquote>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="head"><h2>Find us</h2><span class="rule"></span><p>Demo location and contact details. Not a real business.</p></div>
+  <div class="contact-wrap">
+    <div class="map"><iframe title="Demo location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Gulshan+Avenue+Dhaka&output=embed"></iframe></div>
+    <div class="info">
+      <h3>VELORA (concept demo)</h3>
+      <p>House 00, Road 00, Gulshan Avenue<br>Dhaka (demo address)</p>
+      <p>Phone: +000 0000 000000 (placeholder)<br>Email: hello@velora-demo.example</p>
+      <p><a class="btn gold" id="waContact" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <p class="social"><a href="#" aria-label="Instagram (demo link)">Instagram</a><a href="#" aria-label="Facebook (demo link)">Facebook</a><a href="#" aria-label="TikTok (demo link)">TikTok</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-top"><a href="#home" class="brand"><img src="assets/logo/velora-logo.svg" alt="" width="30" height="30"><span>Velora</span></a>
+  <nav><a href="#menu">Menu</a><a href="#reserve">Reserve</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div>
+  <p>VELORA is a fictional concept created for web design portfolio purposes. Any resemblance to a real business is coincidental. Website design by Jihad Mahmud.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><h3>Your order</h3><button id="closeCart" aria-label="Close cart">&times;</button></div>
+  <div class="drawer-body">
+    <div id="cartItems"></div>
+    <div class="totals" id="totals"></div>
+    <form id="orderForm" novalidate>
+      <fieldset class="seg"><legend>Order type</legend>
+        <label><input type="radio" name="type" value="Pickup" checked><span>Pickup</span></label>
+        <label><input type="radio" name="type" value="Delivery"><span>Delivery</span></label>
+      </fieldset>
+      <label>Name<input name="name" type="text" autocomplete="name"><small class="err"></small></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"><small class="err"></small></label>
+      <label id="addrWrap" hidden>Delivery address<textarea name="address" rows="2"></textarea><small class="err"></small></label>
+      <label>Order notes<textarea name="notes" rows="2" placeholder="Optional"></textarea></label>
+      <button class="btn gold full" type="submit">Send demo order on WhatsApp</button>
+      <p class="note">Demo only. The message opens WhatsApp addressed to a placeholder number. No order is placed and no payment is taken.</p>
+    </form>
+  </div>
+</aside>
+
+<div class="lightbox" id="lightbox"><button aria-label="Close image">&times;</button><img alt=""></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
